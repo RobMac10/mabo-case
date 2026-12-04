@@ -21,6 +21,14 @@
 @media (max-width:420px){.imagined-badge{padding:.45rem .65rem}.imagined-badge .ib-line{font-size:.86rem}}
 @media print{.imagined-badge,.imagined-mini{background:#fff;color:#000;border-color:#000}}
 </style>
+<style id="hero-img-css">
+.hero-img{margin:1.1rem auto 1.3rem;max-width:960px;padding:0 16px;box-sizing:border-box}
+.hero-img.hero-in{padding:0;max-width:none}
+#hero-img img{display:block;width:100%;height:auto;max-width:100%;max-height:min(60vh,440px);object-fit:contain;margin:0 auto;background:rgba(127,127,127,.14);border-radius:6px;box-shadow:0 2px 10px rgba(0,0,0,.18)}
+.hero-img figcaption{font:.84rem/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;margin-top:.5rem;color:inherit;opacity:.88}
+.hero-img figcaption a{color:inherit;text-decoration:underline}
+@media print{#hero-img img{max-height:8cm;box-shadow:none}}
+</style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to the case</a>
@@ -43,7 +51,11 @@
     </div>
   </div>
   <p class="open-line"><em>Open the envelope.</em> Read the notebook through to the last line. Then ask three witnesses. Write a finding. There is no answer at the back.</p>
-  <nav class="tabs" role="tablist" aria-label="Sections">
+  <figure class="hero-img" id="hero-img">
+  <img src="assets/hero-mabo-case.jpg?v=20261204h" width="908" height="724" alt="An old black and white photograph of a courtroom, with judges in wigs and robes seated in a row at a high bench and officials in front of them." fetchpriority="high" decoding="async">
+  <figcaption><span class="hero-lead">The High Court of Australia opens in 1903, the court that would decide Mabo almost ninety years later.</span> Unknown photographer, 6 October 1903, The opening of the first High Court of Australia in the Banco Court, Melbourne (photograph). National Library of Australia, Bib ID 2619670. <a href="https://commons.wikimedia.org/wiki/File:Opening_of_the_first_High_Court_of_Australia_(1903).png" target="_blank" rel="noopener">Source page ↗</a>. Public domain.</figcaption>
+</figure>
+<nav class="tabs" role="tablist" aria-label="Sections">
     <button role="tab" id="tab-notebook" aria-controls="notebook" aria-selected="true" data-tab="notebook">1. The Page</button>
     <button role="tab" id="tab-case" aria-controls="case" aria-selected="false" data-tab="case">2. The Case</button>
     <button role="tab" id="tab-finding" aria-controls="finding" aria-selected="false" data-tab="finding">3. My Finding</button>
